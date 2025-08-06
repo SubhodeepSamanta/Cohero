@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import DashboardWrapper from "./dashboardWrapper";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -27,7 +28,9 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <DashboardWrapper>
+          {children}
+        </DashboardWrapper>
       </body>
     </html>
   );
